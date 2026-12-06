@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Plantilla de dispositivo descubierto en el mapeo de red.
+  Usada por inventario.py como guía de campos a mostrar/capturar.
+-->
+<dispositivo>
+    <hostname>host-ejemplo</hostname>
+    <ip>192.168.1.10</ip>
+    <mac>00:1A:2B:3C:4D:5E</mac>
+    <estado>activo</estado>
+    <tipo>estacion_trabajo</tipo>
+    <sistema_operativo>Windows</sistema_operativo>
+    <fecha_descubrimiento>2026-11-23</fecha_descubrimiento>
+</dispositivo>

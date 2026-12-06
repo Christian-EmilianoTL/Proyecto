@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Plantilla de incidencia de red.
+  Los alumnos completan estos campos desde incidencias.py
+  (consola) y pueden generar nuevos XML a partir de ella.
+-->
+<incidencia>
+    <id>INC-001</id>
+    <titulo>Ejemplo: host sin respuesta</titulo>
+    <descripcion>El dispositivo no responde al ping en la red local.</descripcion>
+    <estado>abierta</estado>
+    <ip_afectada>192.168.1.25</ip_afectada>
+    <fecha>2026-11-23</fecha>
+    <prioridad>media</prioridad>
+</incidencia>
